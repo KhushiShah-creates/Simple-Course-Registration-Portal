@@ -1,0 +1,36 @@
+/* Simple styling for the application */
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+form {
+    margin: 20px auto;
+    width: 300px;
+}
+
+input {
+    display: block;
+    margin: 10px;
+    padding: 8px;
+    width: 90%;
+}
+
+button {
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td,
+th {
+    border: 1px solid black;
+    padding: 10px;
+}
